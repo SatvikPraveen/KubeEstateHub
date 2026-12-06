@@ -39,7 +39,7 @@ services:
       postgres: {condition: service_healthy}
 
   redis:
-    image: redis:8.10-alpine
+    image: redis:8.12-alpine
     command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
