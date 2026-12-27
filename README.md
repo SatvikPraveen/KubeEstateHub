@@ -103,3 +103,7 @@ If you use KubeEstateHub or its validation results, please cite it using
 ## License
 
 [MIT](LICENSE)
+
+---
+
+If this was useful, a star helps others find it.
